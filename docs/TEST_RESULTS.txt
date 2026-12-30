@@ -1,0 +1,73 @@
+Python unit and API integration tests (isolated SQLite databases, AI test doubles only, no live model evaluation).
+
+test_bad_subject_rejected (test_chaseriq.AITests.test_bad_subject_rejected) ... ok
+test_duplicate_item_rejected (test_chaseriq.AITests.test_duplicate_item_rejected) ... ok
+test_invented_deadline_rejected (test_chaseriq.AITests.test_invented_deadline_rejected) ... ok
+test_missing_item_rejected (test_chaseriq.AITests.test_missing_item_rejected) ... ok
+test_model_unavailable_no_fallback (test_chaseriq.AITests.test_model_unavailable_no_fallback) ... ok
+test_output_contains_exact_source_lines (test_chaseriq.AITests.test_output_contains_exact_source_lines) ... ok
+test_wrong_tone_rejected (test_chaseriq.AITests.test_wrong_tone_rejected) ... ok
+test_approval_and_receive_invalidates_draft (test_chaseriq.APITests.test_approval_and_receive_invalidates_draft) ... ok
+test_blocked_escalation_cannot_approve (test_chaseriq.APITests.test_blocked_escalation_cannot_approve) ... ok
+test_contact_correction_normalizes_related_rows (test_chaseriq.APITests.test_contact_correction_normalizes_related_rows) ... ok
+test_correction_restores_eligible_item (test_chaseriq.APITests.test_correction_restores_eligible_item) ... ok
+test_edit_cannot_remove_source_line (test_chaseriq.APITests.test_edit_cannot_remove_source_line) ... ok
+test_evaluation_records_real_check_results_from_test_double (test_chaseriq.APITests.test_evaluation_records_real_check_results_from_test_double) ... ok
+test_failed_regeneration_preserves_approval (test_chaseriq.APITests.test_failed_regeneration_preserves_approval) ... ok
+test_failed_snapshot_preserves_workspace (test_chaseriq.APITests.test_failed_snapshot_preserves_workspace) ... ok
+test_invalid_cell_type_preserves_workspace (test_chaseriq.APITests.test_invalid_cell_type_preserves_workspace) ... ok
+test_invalid_settings (test_chaseriq.APITests.test_invalid_settings) ... ok
+test_manual_edit_with_invented_deadline_rejected (test_chaseriq.APITests.test_manual_edit_with_invented_deadline_rejected) ... ok
+test_no_api_key_does_not_generate (test_chaseriq.APITests.test_no_api_key_does_not_generate) ... ok
+test_reexport_reimports (test_chaseriq.APITests.test_reexport_reimports) ... ok
+test_regeneration_clears_reviews (test_chaseriq.APITests.test_regeneration_clears_reviews) ... ok
+test_restored_due_date_does_not_restore_draft (test_chaseriq.APITests.test_restored_due_date_does_not_restore_draft) ... ok
+test_restored_policy_does_not_restore_approval (test_chaseriq.APITests.test_restored_policy_does_not_restore_approval) ... ok
+test_closed_items_never_eligible (test_chaseriq.RuleTests.test_closed_items_never_eligible) ... ok
+test_conflicting_contact_email (test_chaseriq.RuleTests.test_conflicting_contact_email) ... ok
+test_data_errors_preserved (test_chaseriq.RuleTests.test_data_errors_preserved) ... ok
+test_duplicate_item_ids_are_flagged (test_chaseriq.RuleTests.test_duplicate_item_ids_are_flagged) ... ok
+test_exact_interval_and_wait (test_chaseriq.RuleTests.test_exact_interval_and_wait) ... ok
+test_invalid_file (test_chaseriq.RuleTests.test_invalid_file) ... ok
+test_missing_escalation (test_chaseriq.RuleTests.test_missing_escalation) ... ok
+test_mixed_stages_one_group (test_chaseriq.RuleTests.test_mixed_stages_one_group) ... ok
+test_policy_change_to_ten_days (test_chaseriq.RuleTests.test_policy_change_to_ten_days) ... ok
+test_reminder_history_inconsistent (test_chaseriq.RuleTests.test_reminder_history_inconsistent) ... ok
+test_today_is_not_overdue (test_chaseriq.RuleTests.test_today_is_not_overdue) ... ok
+test_workbook_counts (test_chaseriq.RuleTests.test_workbook_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.403s
+
+OK
+
+Frontend regression tests (Node.js with simulated DOM).
+
+TAP version 13
+# Subtest: edits to an approved subject or body require fresh reviews
+ok 1 - edits to an approved subject or body require fresh reviews
+  ---
+  duration_ms: 25.108916
+  type: 'test'
+  ...
+# Subtest: comparison leaves Firm empty until a valid Firm draft exists
+ok 2 - comparison leaves Firm empty until a valid Firm draft exists
+  ---
+  duration_ms: 0.32375
+  type: 'test'
+  ...
+# Subtest: successful import resets the register before rendering
+ok 3 - successful import resets the register before rendering
+  ---
+  duration_ms: 0.650917
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 84.586417

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChaserIQ | Project follow-up workspace</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">C<span>↗</span></span><div>ChaserIQ<small>PROJECT FOLLOW-UP</small></div></div>
+  <div class="side-label">WORKSPACE</div>
+  <nav aria-label="Main navigation">
+    <button data-view="overview" class="nav active"><span>▦</span> Overview</button>
+    <button data-view="queue" class="nav"><span>✉</span> Reminder queue <b id="nav-count">0</b></button>
+    <button data-view="quality" class="nav"><span>◇</span> Data quality</button>
+    <button data-view="evaluation" class="nav"><span>✓</span> AI evaluation</button>
+    <button data-view="settings" class="nav"><span>⚙</span> Settings</button>
+  </nav>
+  <div class="side-bottom"><div class="pill-side"><i></i> Local demo workspace</div><p>Drafts only · No emails sent</p></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div><div class="top-actions"><span id="reference-date" class="date-chip">No workbook loaded</span><button id="import-btn" class="btn secondary">↑ Import workbook</button><input id="file" type="file" accept=".xlsx" hidden></div></header>
+  <div id="content" class="content" aria-live="polite"></div>
+</main>
+<div id="toast" role="status" class="toast" hidden></div>
+<div id="modal" class="modal-backdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-btn" id="close-modal" aria-label="Close">×</button></div><div id="modal-body"></div></section></div>
+</body>
+</html>
